@@ -1,0 +1,51 @@
+{
+  "catalogue": "Sega Dreamcast",
+  "lookup": 0,
+  "default": "deadcast",
+  "friendly": [
+    "segadreamcast",
+    "segadc",
+    "sdc",
+    "redream",
+    "flycast",
+    "dreamcast",
+    "dc",
+    "deadcast"
+  ],
+  "bios": [
+    {
+      "file": "dc/dc_boot.bin",
+      "hash": "e10c53c2f8b90bab96ead2d368858623"
+    },
+    {
+      "file": "dc/dc_flash.bin",
+      "hash": "0a93f7940c455905bea6e392dfde92a4"
+    }
+  ],
+  "libretro": {
+    "flycast": {
+      "name": "Flycast",
+      "core": "flycast_libretro.so",
+      "config": "Flycast"
+    },
+    "morpheuscast xtreme": {
+      "name": "MorpheusCast Xtreme",
+      "core": "km_morpheuscast_xtreme_libretro.so",
+      "config": "MorpheusCast Xtreme",
+      "bios_required": 0
+    }
+  },
+  "external": {
+    "deadcast": {
+      "name": "Deadcast (Standalone)",
+      "core": "ext-deadcast",
+      "launcher": "deadcast.sh"
+    },
+    "flycast": {
+      "name": "Flycast (Standalone)",
+      "core": "ext-flycast",
+      "launcher": "flycast.sh"
+    }
+  },
+  "runtime": "external"
+}
