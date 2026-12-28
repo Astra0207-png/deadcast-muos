@@ -14,7 +14,7 @@ This repository contains the muOS integration files (launch script, core manifes
 1. Download `Deadcast_muOS.muxzip` from the **Releases** section.
 2. Copy `Deadcast_muOS.muxzip` into `ARCHIVE/` on your SD card.
 3. Open **Applications -> Archive Manager** on your handheld and install it.
-4. Place `dc_boot.bin` and `dc_flash.bin` inside `MUOS/bios/dc/` (or `MUOS/bios/`).
+4. Place `dc_boot.bin` and `dc_flash.bin` inside `MUOS/bios/dc/`.
 5. Highlight your Dreamcast folder in **Explore**, press **Select -> Assign Core -> Sega -> Sega Dreamcast -> Deadcast (Standalone)**.
 
 ## Controls
