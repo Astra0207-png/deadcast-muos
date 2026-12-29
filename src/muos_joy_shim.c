@@ -18,7 +18,7 @@ typedef union {
 } SDL_Event_Compat;
 
 typedef struct {
-    int32_t bindType; /* 0 = NONE, 1 = BUTTON, 2 = AXIS, 3 = HAT */
+    int32_t bindType;
     union {
         int button;
         int axis;
@@ -29,7 +29,6 @@ typedef struct {
 #define SDL_JOYBUTTONDOWN 0x603
 #define SDL_JOYBUTTONUP   0x604
 
-/* Indices esperados por tu Deadcast Brick.cfg */
 #define BRICK_B      0
 #define BRICK_A      1
 #define BRICK_Y      2
@@ -49,7 +48,6 @@ static uint8_t dynamic_map[32];
 static int map_initialized = 0;
 static int using_dynamic_map = 0;
 
-/* Fallback fijo (el que ya te funciona en Brick Pro con muOS-Keys) */
 static uint8_t fallback_map(uint8_t btn) {
     switch (btn) {
         case 6:  return BRICK_A;
@@ -65,7 +63,6 @@ static uint8_t fallback_map(uint8_t btn) {
     }
 }
 
-/* Indices estandar de SDL_GameControllerButton en SDL2 */
 enum {
     SDL_CONTROLLER_BUTTON_A = 0,
     SDL_CONTROLLER_BUTTON_B = 1,
